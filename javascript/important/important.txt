@@ -1,0 +1,18 @@
+diffrence between  let var and const
+hoisting 
+global execution context of js
+window object
+temporal dead zone
+function, type of function
+higher order function
+call back function
+settimeout, setinterval,ifee(immediate invoke function expression)
+object array,destructring of object and destructring of array
+rest and spread,map filter reduce
+lexical scope,closure, event loop event emmiter
+asynch,await,promises,fetch,api handling
+foreach,for of,for in
+document object model(dom)
+crud operation on dom
+                      closure and lexical
+ 
